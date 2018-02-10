@@ -1,1 +1,1 @@
-Welcome to the open-ethereum-pool wiki!
+[List of open pools](List-Of-Open-Pools)
