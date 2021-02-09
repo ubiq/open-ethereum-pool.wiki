@@ -5,3 +5,4 @@
 * [ASIA UBIQ POOL](http://pool.ubq.tw)
 * [COIN-MINERS](https://ubiq.coin-miners.info)
 * [POOL SEXY](http://ubq.pool.sexy)
+* [PHOENIXMAX](https://ubiq.phoenixmax.org)
